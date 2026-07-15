@@ -1,0 +1,38 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="700" rx="32" fill="#F8FAFC"/>
+  <rect x="60" y="70" width="240" height="120" rx="20" fill="#E0F2FE"/>
+  <rect x="330" y="70" width="240" height="120" rx="20" fill="#DCFCE7"/>
+  <rect x="600" y="70" width="240" height="120" rx="20" fill="#F5F3FF"/>
+  <rect x="870" y="70" width="270" height="120" rx="20" fill="#FEF3C7"/>
+  <rect x="195" y="300" width="260" height="120" rx="20" fill="#F1F5F9"/>
+  <rect x="500" y="300" width="260" height="120" rx="20" fill="#F1F5F9"/>
+  <rect x="805" y="300" width="260" height="120" rx="20" fill="#F1F5F9"/>
+  <rect x="330" y="520" width="260" height="110" rx="20" fill="#ECFCCB"/>
+  <rect x="640" y="520" width="260" height="110" rx="20" fill="#FFE4E6"/>
+  <path d="M300 130H330" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M570 130H600" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M840 130H870" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M720 190V250H325V300" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M720 190V250H630V300" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M720 190V250H935V300" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M455 420V470H460V520" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M935 420V470H770V520" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="120" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="700">Study Intake</text>
+  <text x="180" y="160" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle">pair / IDs / local files</text>
+  <text x="450" y="120" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="700">Route Selector</text>
+  <text x="450" y="160" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle">API / browser / VCF / CSV</text>
+  <text x="720" y="120" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="700">Design Guard</text>
+  <text x="720" y="160" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle">overlap / ancestry / outcome scale</text>
+  <text x="1005" y="120" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="700">Regime Router</text>
+  <text x="1005" y="160" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="22" text-anchor="middle">standard / MRlap / cis / MVMR</text>
+  <text x="325" y="350" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" font-weight="700">Project Scaffold</text>
+  <text x="325" y="385" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">portable folders and manifests</text>
+  <text x="630" y="350" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" font-weight="700">Runnable Scripts</text>
+  <text x="630" y="385" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">save real code before execution</text>
+  <text x="935" y="350" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle" font-weight="700">Report Pack</text>
+  <text x="935" y="385" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">methods, checklist, captions</text>
+  <text x="460" y="572" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" font-weight="700">Optional discovery lane</text>
+  <text x="460" y="605" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle">disease-first shortlist, then handoff</text>
+  <text x="770" y="572" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="24" text-anchor="middle" font-weight="700">STROBE-MR outputs</text>
+  <text x="770" y="605" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle">summary shell and publication checks</text>
+</svg>

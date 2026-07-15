@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# R / local analysis
+.Rhistory
+.RData
+.Renviron
+
+# Outputs
+output/
+dist/
+tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

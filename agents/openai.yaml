@@ -1,0 +1,4 @@
+interface:
+  display_name: "MR Study Copilot"
+  short_description: "Route, scaffold, and package Mendelian randomization studies"
+  default_prompt: "Use $mr-study-copilot to route my MR study, build a reproducible project scaffold, and generate a STROBE-MR-ready methods pack."
