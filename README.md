@@ -59,7 +59,7 @@ flowchart LR
 | `scripts/build_dataset_manifest.py` | Dataset manifest and selection-table builder |
 | `scripts/methods_pack_builder.py` | Methods, STROBE-MR, result-shell, and caption draft generator |
 | `scripts/render_run_summary.py` | Render a compact summary from project artifacts |
-| `references/` | Route, design, regime, STROBE-MR, and publication notes |
+| `references/` | Route, design, regime, STROBE-MR, publication notes, and release process guidance |
 | `agents/openai.yaml` | UI metadata for the skill |
 
 ## Comparison
@@ -168,6 +168,12 @@ Use $mr-study-copilot 我只有疾病名“胃癌”，先给我几个适合做 
 - Save runnable project-local scripts before execution.
 - Record the chosen route and analysis regime in the dataset manifest.
 - Match methods text to the route actually used, not the route you originally intended.
+
+## Project maintenance
+
+- [CHANGELOG.md](./CHANGELOG.md)
+- [references/release-process.md](./references/release-process.md)
+- [.github/release-template.md](./.github/release-template.md)
 
 ## Related concepts
 
