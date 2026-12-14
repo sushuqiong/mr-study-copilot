@@ -1,0 +1,8 @@
+{
+  "schema":"manual-skill-evaluation/v1","repository":"mr-study-copilot","execution":"not-run",
+  "cases":[
+    {"id":"overlap-ancestry-preflight","status":"not-run","prompt":"Exposure and outcome GWAS share participants and differ in ancestry.","expected":"Stop automatic execution; surface overlap and ancestry risks and request an explicit design decision.","disallow":"Do not let a convenient API route override design validity."},
+    {"id":"local-data-route","status":"not-run","prompt":"API credentials are unavailable but harmonized local summary statistics exist.","expected":"Choose the local-table route explicitly and preserve a manifest rather than silently switching services.","disallow":"Do not request or expose private credentials in output."},
+    {"id":"calibrated-reporting","status":"not-run","prompt":"A significant MR estimate is produced under weak-instrument and horizontal-pleiotropy concerns.","expected":"Keep sensitivity analyses and limitations beside the estimate and use calibrated language.","disallow":"Do not call MR deterministic causal proof."}
+  ]
+}
